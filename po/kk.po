@@ -20,12 +20,12 @@ msgstr ""
 
 #: panel-plugin/cpu.cc:185 panel-plugin/cpugraph.desktop.in:6
 msgid "Graphical representation of the CPU load"
-msgstr "Процессор жүктелудің графикалық бейнелеуі"
+msgstr "Процессор жүктемесін график түрінде көрсету"
 
 #: panel-plugin/cpu.cc:717
 #, c-format
 msgid "CPU usage: %.1f%%"
-msgstr "Процессор қолданылуы: %.1f%%"
+msgstr "Процессор жүктемесі: %.1f%%"
 
 #: panel-plugin/properties.cc:70
 msgid ""
@@ -40,7 +40,7 @@ msgstr "'Ыстық нүктелер' тек оңтайлы емес SMT жос�
 
 #: panel-plugin/properties.cc:110
 msgid "CPU Graph Properties"
-msgstr "Процессор графигі модуль қасиеттері"
+msgstr "Процессор графигінің қасиеттері"
 
 #: panel-plugin/properties.cc:114
 msgid "_Close"
@@ -52,13 +52,13 @@ msgstr "Терминалда орындау"
 
 #: panel-plugin/properties.cc:149
 msgid "Use startup notification"
-msgstr "Қосылу ескертуін қолдану"
+msgstr "Іске қосу туралы хабарландыруды қолдану"
 
 #: panel-plugin/properties.cc:156
 msgid ""
 "Color used to highlight potentially suboptimal\n"
 "placement of threads on CPUs with SMT"
-msgstr "SMT бар процессорларда ағындардың оңтайлы емес орналасуын ерекшелеу үшін қолданылатын түс"
+msgstr "SMT бар процессорларда ағындардың ықтимал тиімсіз орналасуын\nтүспен ерекшелеуге арналған түс"
 
 #: panel-plugin/properties.cc:172
 msgid "Display SMT statistics"
@@ -102,11 +102,11 @@ msgstr "Пайдаланушы:"
 
 #: panel-plugin/properties.cc:222
 msgid "Nice:"
-msgstr "Ергіштік:"
+msgstr "Төмен басымдық:"
 
 #: panel-plugin/properties.cc:225
 msgid "IO wait:"
-msgstr "IO күту:"
+msgstr "Е/Ш күту:"
 
 #: panel-plugin/properties.cc:228
 msgid "Background:"
@@ -115,8 +115,8 @@ msgstr "Фон:"
 #: panel-plugin/properties.cc:234
 msgid "Show current usage bar"
 msgid_plural "Show current usage bars"
-msgstr[0] "Қолдану панелін көрсету"
-msgstr[1] "Қолдану панелін көрсету"
+msgstr[0] "Ағымдағы жүктеме жолағын көрсету"
+msgstr[1] "Ағымдағы жүктеме жолағын көрсету"
 
 #: panel-plugin/properties.cc:240
 msgid "Bars color:"
@@ -124,15 +124,15 @@ msgstr "Бағандар түстері:"
 
 #: panel-plugin/properties.cc:245
 msgid "Show frame"
-msgstr "Қоршауын көрсету"
+msgstr "Жақтауды көрсету"
 
 #: panel-plugin/properties.cc:250
 msgid "Show border"
-msgstr "Шекарасын көрсету"
+msgstr "Жиекті көрсету"
 
 #: panel-plugin/properties.cc:261
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: panel-plugin/properties.cc:262
 msgid "Advanced"
@@ -164,7 +164,7 @@ msgstr "Ең баяу (~3с)"
 
 #: panel-plugin/properties.cc:404
 msgid "Update Interval:"
-msgstr "Жаңарту мерзімі:"
+msgstr "Жаңарту аралығы:"
 
 #: panel-plugin/properties.cc:416
 msgid "All"
@@ -184,7 +184,7 @@ msgstr "Биіктігі:"
 
 #: panel-plugin/properties.cc:451
 msgid "Threshold (%):"
-msgstr "Табалдырықты мәні (%):"
+msgstr "Шекті мән (%):"
 
 #: panel-plugin/properties.cc:463
 msgid "Spacing:"
@@ -204,7 +204,7 @@ msgstr "Плагинді сол жақ батырмамен шерткенде �
 
 #: panel-plugin/properties.cc:486
 msgid "If not specified, it defaults to xfce4-taskmanager, htop or top."
-msgstr "Көрсетілмеген жағдайда, әдепкі бойынша xfce4-taskmanager, htop немесе top қолданылады."
+msgstr "Көрсетілмеген жағдайда, бастапқыда xfce4-taskmanager, htop немесе top қолданылады."
 
 #: panel-plugin/properties.cc:514
 msgid "Disabled"
@@ -220,7 +220,7 @@ msgstr "LED"
 
 #: panel-plugin/properties.cc:517
 msgid "No history"
-msgstr "Тарихы"
+msgstr "Тарихсыз"
 
 #: panel-plugin/properties.cc:518
 msgid "Grid"
@@ -232,7 +232,7 @@ msgstr "Режимі:"
 
 #: panel-plugin/properties.cc:561
 msgid "Solid"
-msgstr "Бүтін"
+msgstr "Тұтас"
 
 #: panel-plugin/properties.cc:562
 msgid "Gradient"
@@ -244,7 +244,7 @@ msgstr "Жалын"
 
 #: panel-plugin/properties.cc:565
 msgid "Detailed"
-msgstr "Толығырақ"
+msgstr "Егжей-тегжейлі"
 
 #: panel-plugin/properties.cc:570
 msgid "Color mode: "
