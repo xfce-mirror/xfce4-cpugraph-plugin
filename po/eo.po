@@ -1,0 +1,287 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-cpugraph-plugin package.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"PO-Revision-Date: 2013-07-03 18:54+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-panel-plugins/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/cpu.cc:185 panel-plugin/cpugraph.desktop.in:6
+msgid "Graphical representation of the CPU load"
+msgstr "Grafika prezento de la CPU-ŝarĝo"
+
+#: panel-plugin/cpu.cc:717
+#, c-format
+msgid "CPU usage: %.1f%%"
+msgstr "Uzado de CPU: %.1f%%"
+
+#: panel-plugin/properties.cc:70
+msgid ""
+"'Overall' is showing the impact on the overall performance of the machine."
+msgstr "'Entute' montras la efikon sur la tuta rendimento de la komputilo."
+
+#: panel-plugin/properties.cc:71
+msgid ""
+"'Hotspots' is showing the momentary performance impact on just the threads "
+"involved in suboptimal SMT scheduling decisions."
+msgstr "'Varmaj punktoj' montras la momentan efikon sur la rendimento nur ĉe la fadenoj koncernataj de malpli ol optimumaj planaj decidoj pri SMT."
+
+#: panel-plugin/properties.cc:110
+msgid "CPU Graph Properties"
+msgstr "Ecoj de CPU-grafikaĵo"
+
+#: panel-plugin/properties.cc:114
+msgid "_Close"
+msgstr "_Fermi"
+
+#: panel-plugin/properties.cc:143
+msgid "Run in terminal"
+msgstr "Lanĉi en terminalo"
+
+#: panel-plugin/properties.cc:149
+msgid "Use startup notification"
+msgstr "Uzi start-notifikilon"
+
+#: panel-plugin/properties.cc:156
+msgid ""
+"Color used to highlight potentially suboptimal\n"
+"placement of threads on CPUs with SMT"
+msgstr "Koloro uzata por emfazi eble malpli ol optimuman\nlokadon de fadenoj sur CPU-oj kun SMT"
+
+#: panel-plugin/properties.cc:172
+msgid "Display SMT statistics"
+msgstr "Montri statistikojn pri SMT"
+
+#: panel-plugin/properties.cc:182
+msgid "Highlight suboptimal SMT scheduling"
+msgstr "Emfazi malpli ol optimuman planadon de SMT"
+
+#: panel-plugin/properties.cc:189
+msgid "SMT issues color:"
+msgstr "Koloro de SMT-problemoj:"
+
+#: panel-plugin/properties.cc:194
+msgid "Use non-linear time-scale"
+msgstr "Uzi nelinearan temposkalon"
+
+#: panel-plugin/properties.cc:199
+msgid "Per-core history graphs"
+msgstr "Historiaj grafikaĵoj laŭ kerno"
+
+#: panel-plugin/properties.cc:207
+msgid "Color 1:"
+msgstr "Koloro 1:"
+
+#: panel-plugin/properties.cc:210
+msgid "Color 2:"
+msgstr "Koloro 2:"
+
+#: panel-plugin/properties.cc:213
+msgid "Color 3:"
+msgstr "Koloro 3:"
+
+#: panel-plugin/properties.cc:216
+msgid "System:"
+msgstr "Sistemo:"
+
+#: panel-plugin/properties.cc:219
+msgid "User:"
+msgstr "Uzanto:"
+
+#: panel-plugin/properties.cc:222
+msgid "Nice:"
+msgstr "Nice:"
+
+#: panel-plugin/properties.cc:225
+msgid "IO wait:"
+msgstr "Atendo de eneligo:"
+
+#: panel-plugin/properties.cc:228
+msgid "Background:"
+msgstr "Fono:"
+
+#: panel-plugin/properties.cc:234
+msgid "Show current usage bar"
+msgid_plural "Show current usage bars"
+msgstr[0] "Montri breton de nuna uzado"
+msgstr[1] "Montri bretojn de nuna uzado"
+
+#: panel-plugin/properties.cc:240
+msgid "Bars color:"
+msgstr "Koloro de bretoj:"
+
+#: panel-plugin/properties.cc:245
+msgid "Show frame"
+msgstr "Montri kadron"
+
+#: panel-plugin/properties.cc:250
+msgid "Show border"
+msgstr "Montri bordon"
+
+#: panel-plugin/properties.cc:261
+msgid "Appearance"
+msgstr "Aspekto"
+
+#: panel-plugin/properties.cc:262
+msgid "Advanced"
+msgstr "Altnivela"
+
+#: panel-plugin/properties.cc:263
+msgid "Stats"
+msgstr "Statistikoj"
+
+#: panel-plugin/properties.cc:397
+msgid "Fastest (~250ms)"
+msgstr "Plej rapida (~250ms)"
+
+#: panel-plugin/properties.cc:398
+msgid "Fast (~500ms)"
+msgstr "Rapida (~500ms)"
+
+#: panel-plugin/properties.cc:399
+msgid "Normal (~750ms)"
+msgstr "Normala (~750ms)"
+
+#: panel-plugin/properties.cc:400
+msgid "Slow (~1s)"
+msgstr "Malrapida (~1s)"
+
+#: panel-plugin/properties.cc:401
+msgid "Slowest (~3s)"
+msgstr "Plej malrapida (~3s)"
+
+#: panel-plugin/properties.cc:404
+msgid "Update Interval:"
+msgstr "Intertempo de ĝisdatigo:"
+
+#: panel-plugin/properties.cc:416
+msgid "All"
+msgstr "Ĉiuj"
+
+#: panel-plugin/properties.cc:420
+msgid "Tracked Core:"
+msgstr "Observata kerno:"
+
+#: panel-plugin/properties.cc:436
+msgid "Width:"
+msgstr "Larĝo:"
+
+#: panel-plugin/properties.cc:438
+msgid "Height:"
+msgstr "Alto:"
+
+#: panel-plugin/properties.cc:451
+msgid "Threshold (%):"
+msgstr "Sojlo (%):"
+
+#: panel-plugin/properties.cc:463
+msgid "Spacing:"
+msgstr "Interspaco:"
+
+#: panel-plugin/properties.cc:466
+msgid "Spacing between per-core history graphs"
+msgstr "Interspaco inter historiaj grafikaĵoj laŭ kerno"
+
+#: panel-plugin/properties.cc:477
+msgid "Associated command:"
+msgstr "Asociita komando:"
+
+#: panel-plugin/properties.cc:485
+msgid "The command to run when the plugin is left-clicked."
+msgstr "La komando lanĉota, kiam oni maldekstre alklakas la kromprogramon."
+
+#: panel-plugin/properties.cc:486
+msgid "If not specified, it defaults to xfce4-taskmanager, htop or top."
+msgstr "Se ne specifita, ĝi defaŭltas al xfce4-taskmanager, htop aŭ top."
+
+#: panel-plugin/properties.cc:514
+msgid "Disabled"
+msgstr "Malebligita"
+
+#: panel-plugin/properties.cc:515
+msgid "Normal"
+msgstr "Normala"
+
+#: panel-plugin/properties.cc:516
+msgid "LED"
+msgstr "LED"
+
+#: panel-plugin/properties.cc:517
+msgid "No history"
+msgstr "Neniu historio"
+
+#: panel-plugin/properties.cc:518
+msgid "Grid"
+msgstr "Krado"
+
+#: panel-plugin/properties.cc:531
+msgid "Mode:"
+msgstr "Reĝimo:"
+
+#: panel-plugin/properties.cc:561
+msgid "Solid"
+msgstr "Solida"
+
+#: panel-plugin/properties.cc:562
+msgid "Gradient"
+msgstr "Gradiento"
+
+#: panel-plugin/properties.cc:563
+msgid "Fire"
+msgstr "Fajro"
+
+#: panel-plugin/properties.cc:565
+msgid "Detailed"
+msgstr "Detala"
+
+#: panel-plugin/properties.cc:570
+msgid "Color mode: "
+msgstr "Reĝimo de koloro: "
+
+#: panel-plugin/properties.cc:680
+msgid "SMT detected: Yes"
+msgstr "SMT detektita: Jes"
+
+#: panel-plugin/properties.cc:680
+msgid "SMT detected: No"
+msgstr "SMT detektita: Ne"
+
+#: panel-plugin/properties.cc:705
+#, c-format
+msgid "Number of SMT scheduling incidents: %u"
+msgstr "Nombro da planaj okazaĵoj de SMT: %u"
+
+#: panel-plugin/properties.cc:710
+msgid "Estimated performance impact:"
+msgstr "Taksita efiko sur la rendimento:"
+
+#: panel-plugin/properties.cc:711
+#, c-format
+msgid "Overall: %.3g%%"
+msgstr "Entute: %.3g%%"
+
+#: panel-plugin/properties.cc:712
+#, c-format
+msgid "Hotspots: %.3g%%"
+msgstr "Varmaj punktoj: %.3g%%"
+
+#: panel-plugin/properties.cc:724
+msgid "SMT detected: N/A"
+msgstr "SMT detektita: n/d"
+
+#: panel-plugin/cpugraph.desktop.in:5
+msgid "CPU Graph"
+msgstr "CPU-grafikaĵo"
