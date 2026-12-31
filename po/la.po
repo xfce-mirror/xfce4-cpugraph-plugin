@@ -1,0 +1,285 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-cpugraph-plugin package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Panel Plugins\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:06+0200\n"
+"PO-Revision-Date: 2013-07-03 18:54+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-panel-plugins/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/cpu.cc:185 panel-plugin/cpugraph.desktop.in:6
+msgid "Graphical representation of the CPU load"
+msgstr "Imāgō graphica oneris CPU"
+
+#: panel-plugin/cpu.cc:717
+#, c-format
+msgid "CPU usage: %.1f%%"
+msgstr "Ūsus CPU: %.1f%%"
+
+#: panel-plugin/properties.cc:70
+msgid ""
+"'Overall' is showing the impact on the overall performance of the machine."
+msgstr "'Ūniversē' ostendit quantum tōtum systēma tardētur."
+
+#: panel-plugin/properties.cc:71
+msgid ""
+"'Hotspots' is showing the momentary performance impact on just the threads "
+"involved in suboptimal SMT scheduling decisions."
+msgstr "'Fīla affecta' ostendit quantum hōc mōmentō tardentur ea tantum fīla quae in CPU cum SMT minus aptē collocāta sunt."
+
+#: panel-plugin/properties.cc:110
+msgid "CPU Graph Properties"
+msgstr "Optiōnēs diagrammatis CPU"
+
+#: panel-plugin/properties.cc:114
+msgid "_Close"
+msgstr "_Claude"
+
+#: panel-plugin/properties.cc:143
+msgid "Run in terminal"
+msgstr "Exsequere in terminālī"
+
+#: panel-plugin/properties.cc:149
+msgid "Use startup notification"
+msgstr "Adhibe nūntium initiī"
+
+#: panel-plugin/properties.cc:156
+msgid ""
+"Color used to highlight potentially suboptimal\n"
+"placement of threads on CPUs with SMT"
+msgstr "Color quō fīla fortasse minus aptē collocāta\nin CPU cum SMT distinguuntur"
+
+#: panel-plugin/properties.cc:172
+msgid "Display SMT statistics"
+msgstr "Ostende data statistica SMT"
+
+#: panel-plugin/properties.cc:182
+msgid "Highlight suboptimal SMT scheduling"
+msgstr "Distingue fīla minus aptē collocāta in CPU cum SMT"
+
+#: panel-plugin/properties.cc:189
+msgid "SMT issues color:"
+msgstr "Color problēmatum SMT:"
+
+#: panel-plugin/properties.cc:194
+msgid "Use non-linear time-scale"
+msgstr "Adhibe scālam temporis nōn līneārem"
+
+#: panel-plugin/properties.cc:199
+msgid "Per-core history graphs"
+msgstr "Diagrammata historiae per nucleum"
+
+#: panel-plugin/properties.cc:207
+msgid "Color 1:"
+msgstr "Color I:"
+
+#: panel-plugin/properties.cc:210
+msgid "Color 2:"
+msgstr "Color II:"
+
+#: panel-plugin/properties.cc:213
+msgid "Color 3:"
+msgstr "Color III:"
+
+#: panel-plugin/properties.cc:216
+msgid "System:"
+msgstr "Systēma:"
+
+#: panel-plugin/properties.cc:219
+msgid "User:"
+msgstr "Ūsor:"
+
+#: panel-plugin/properties.cc:222
+msgid "Nice:"
+msgstr "Opera minōris priōritātis:"
+
+#: panel-plugin/properties.cc:225
+msgid "IO wait:"
+msgstr "Exspectātiō I/O:"
+
+#: panel-plugin/properties.cc:228
+msgid "Background:"
+msgstr "Fundus:"
+
+#: panel-plugin/properties.cc:234
+msgid "Show current usage bar"
+msgid_plural "Show current usage bars"
+msgstr[0] "Ostende virgam ūsūs praesentis"
+msgstr[1] "Ostende virgās ūsūs praesentis"
+
+#: panel-plugin/properties.cc:240
+msgid "Bars color:"
+msgstr "Color virgārum:"
+
+#: panel-plugin/properties.cc:245
+msgid "Show frame"
+msgstr "Ostende marginem"
+
+#: panel-plugin/properties.cc:250
+msgid "Show border"
+msgstr "Adde spatium circumiectum"
+
+#: panel-plugin/properties.cc:261
+msgid "Appearance"
+msgstr "Aspectus"
+
+#: panel-plugin/properties.cc:262
+msgid "Advanced"
+msgstr "Prōvectae"
+
+#: panel-plugin/properties.cc:263
+msgid "Stats"
+msgstr "Data statistica"
+
+#: panel-plugin/properties.cc:397
+msgid "Fastest (~250ms)"
+msgstr "Celerrimum (~CCL ms)"
+
+#: panel-plugin/properties.cc:398
+msgid "Fast (~500ms)"
+msgstr "Celere (~D ms)"
+
+#: panel-plugin/properties.cc:399
+msgid "Normal (~750ms)"
+msgstr "Normāle (~DCCL ms)"
+
+#: panel-plugin/properties.cc:400
+msgid "Slow (~1s)"
+msgstr "Lentum (~I s)"
+
+#: panel-plugin/properties.cc:401
+msgid "Slowest (~3s)"
+msgstr "Lentissimum (~III s)"
+
+#: panel-plugin/properties.cc:404
+msgid "Update Interval:"
+msgstr "Intervāllum renovātiōnis:"
+
+#: panel-plugin/properties.cc:416
+msgid "All"
+msgstr "Omnēs"
+
+#: panel-plugin/properties.cc:420
+msgid "Tracked Core:"
+msgstr "Nucleus observātus:"
+
+#: panel-plugin/properties.cc:436
+msgid "Width:"
+msgstr "Lātitūdō:"
+
+#: panel-plugin/properties.cc:438
+msgid "Height:"
+msgstr "Altitūdō:"
+
+#: panel-plugin/properties.cc:451
+msgid "Threshold (%):"
+msgstr "Līmes (%):"
+
+#: panel-plugin/properties.cc:463
+msgid "Spacing:"
+msgstr "Intervāllum:"
+
+#: panel-plugin/properties.cc:466
+msgid "Spacing between per-core history graphs"
+msgstr "Intervāllum inter diagrammata historiae singulōrum nucleōrum"
+
+#: panel-plugin/properties.cc:477
+msgid "Associated command:"
+msgstr "Iussum sociātum:"
+
+#: panel-plugin/properties.cc:485
+msgid "The command to run when the plugin is left-clicked."
+msgstr "Iussum exsequendum cum īnsertum clāve sinistrā mūris premitur."
+
+#: panel-plugin/properties.cc:486
+msgid "If not specified, it defaults to xfce4-taskmanager, htop or top."
+msgstr "Sī nūllum iussum indicātur, ex praedēsignātō adhibētur xfce4-taskmanager, htop aut top."
+
+#: panel-plugin/properties.cc:514
+msgid "Disabled"
+msgstr "Vetitum"
+
+#: panel-plugin/properties.cc:515
+msgid "Normal"
+msgstr "Normālis"
+
+#: panel-plugin/properties.cc:516
+msgid "LED"
+msgstr "LED"
+
+#: panel-plugin/properties.cc:517
+msgid "No history"
+msgstr "Nūlla historia"
+
+#: panel-plugin/properties.cc:518
+msgid "Grid"
+msgstr "Rēticulum"
+
+#: panel-plugin/properties.cc:531
+msgid "Mode:"
+msgstr "Modus:"
+
+#: panel-plugin/properties.cc:561
+msgid "Solid"
+msgstr "Color ūniformis"
+
+#: panel-plugin/properties.cc:562
+msgid "Gradient"
+msgstr "Color gradātiōnis"
+
+#: panel-plugin/properties.cc:563
+msgid "Fire"
+msgstr "Ignis"
+
+#: panel-plugin/properties.cc:565
+msgid "Detailed"
+msgstr "Per genera"
+
+#: panel-plugin/properties.cc:570
+msgid "Color mode: "
+msgstr "Modus colōris: "
+
+#: panel-plugin/properties.cc:680
+msgid "SMT detected: Yes"
+msgstr "SMT: Inventum est"
+
+#: panel-plugin/properties.cc:680
+msgid "SMT detected: No"
+msgstr "SMT: Nōn inventum est"
+
+#: panel-plugin/properties.cc:705
+#, c-format
+msgid "Number of SMT scheduling incidents: %u"
+msgstr "Numerus problēmatum in distribūtiōne SMT: %u"
+
+#: panel-plugin/properties.cc:710
+msgid "Estimated performance impact:"
+msgstr "Dēminūtiō efficientiae aestimāta:"
+
+#: panel-plugin/properties.cc:711
+#, c-format
+msgid "Overall: %.3g%%"
+msgstr "Ūniversē: %.3g%%"
+
+#: panel-plugin/properties.cc:712
+#, c-format
+msgid "Hotspots: %.3g%%"
+msgstr "Fīla affecta: %.3g%%"
+
+#: panel-plugin/properties.cc:724
+msgid "SMT detected: N/A"
+msgstr "SMT: Nōn constat"
+
+#: panel-plugin/cpugraph.desktop.in:5
+msgid "CPU Graph"
+msgstr "Diagramma CPU"
